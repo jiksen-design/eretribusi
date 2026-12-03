@@ -1,0 +1,35 @@
+.sidebar {
+    width: 100%;
+}
+
+@media (min-width: 992px) {
+    .sidebar {
+        width: 260px;
+        min-height: 100vh;
+        flex-shrink: 0;
+    }
+}
+
+.map-container {
+    height: 420px;
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 1px solid #dee2e6;
+    z-index: 1;
+}
+
+.map-picker {
+    height: 300px;
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 1px solid #dee2e6;
+}
+
+.stat-card {
+    border-left: 4px solid;
+    transition: transform 0.15s ease-in-out;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+}
